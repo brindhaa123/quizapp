@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="UTF-8" />
+  <title>Quiz App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container" id="home">
+    <h1>Welcome to the Quiz</h1>
+    <button onclick="showInstructions()">Start Quiz</button>
+  </div>
+
+  <div class="container" id="instruction" style="display: none;">
+    <h2>Instructions</h2>
+    <p>Total Number of Questions: 5</p>
+    <p>Each correct answer gives 1 point.</p>
+    <p>You will have <strong>60 seconds</strong> to complete the quiz.</p>
+    <button onclick="startQuiz()">Start</button>
+  </div>
+
+  <div class="container" id="quiz" style="display: none;">
+    <div id="timer">Time Left: 60s</div>
+    <h2 id="question"></h2>
+    <div id="options"></div>
+    <button onclick="nextQuestion()">Next</button>
+  </div>
+
+  <div class="container" id="result" style="display: none;">
+    <h2>Quiz Result</h2>
+    <p>Total Questions: <span id="totalQuestions"></span></p>
+    <p>Attempted: <span id="attempted"></span></p>
+    <p>Correct: <span id="correct"></span></p>
+    <p>Wrong: <span id="wrong"></span></p>
+    <p>Percentage: <span id="percentage"></span>%</p>
+    <p>Your Score: <span id="score"></span>/5</p>
+    <button onclick="tryAgain()">Try Again</button>
+    <button onclick="goHome()">Home</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
